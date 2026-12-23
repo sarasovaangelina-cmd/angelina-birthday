@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#350713">
+<title>Приглашение на день рождения · Ангелина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#350713;--wine2:#4a0b1d;--rose:#e7b8bd;--rose2:#c98c98;
+  --cream:#f7e9e7;--line:rgba(231,184,189,.42);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#21040c;color:var(--cream);font-family:Manrope,Arial,sans-serif}
+main{overflow:hidden}
+.section{
+  min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;
+  padding:76px 22px;background:
+  radial-gradient(ellipse at 18% 18%,rgba(130,24,52,.28),transparent 42%),
+  radial-gradient(ellipse at 85% 78%,rgba(112,15,42,.25),transparent 38%),
+  linear-gradient(135deg,#26050e,#430b1b 48%,#26050e);
+  isolation:isolate;
+}
+.section:before,.section:after{content:"";position:absolute;inset:14px;border:1px solid rgba(231,184,189,.13);pointer-events:none}
+.section:after{inset:21px;border-color:rgba(231,184,189,.07)}
+.content{width:min(100%,560px);position:relative;z-index:2;text-align:center}
+.eyebrow{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--rose);line-height:2}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;color:var(--rose);margin:18px 0}
+h1{font-size:clamp(48px,13vw,86px);line-height:.92;letter-spacing:.025em}
+h2{font-size:clamp(42px,10vw,66px);line-height:1}
+p{font-size:14px;line-height:2;letter-spacing:.09em;color:#f0d4d4}
+.script{font-family:Parisienne,cursive;color:var(--rose);font-size:clamp(44px,11vw,68px);line-height:1.15}
+.ornament{color:var(--rose2);font-size:26px;letter-spacing:.5em;margin:24px 0}
+.rule{height:1px;width:min(78%,320px);background:linear-gradient(90deg,transparent,var(--rose2),transparent);margin:22px auto}
+.bow{position:absolute;width:170px;height:95px;top:7%;right:-28px;opacity:.82;transform:rotate(12deg);filter:drop-shadow(0 10px 12px #160008)}
+.bow:before,.bow:after{content:"";position:absolute;top:8px;width:78px;height:58px;border:3px solid #9e4258;background:linear-gradient(145deg,rgba(218,126,145,.45),rgba(70,5,22,.55));}
+.bow:before{left:8px;border-radius:8px 65px 8px 65px;transform:rotate(18deg)}
+.bow:after{right:8px;border-radius:65px 8px 65px 8px;transform:rotate(-18deg)}
+.bow span{position:absolute;z-index:2;left:73px;top:29px;width:25px;height:26px;border-radius:7px;background:linear-gradient(135deg,#d58a9b,#6f1830);border:1px solid #e3a8b2}
+.ribbon{position:absolute;bottom:-30px;left:-42px;width:210px;height:75px;border:12px solid rgba(147,42,66,.72);border-left-color:transparent;border-bottom-color:transparent;border-radius:50%;transform:rotate(25deg);filter:drop-shadow(0 4px 5px #160008)}
+.spark{position:absolute;color:#e8aeb8;font-size:23px;opacity:.85}
+.s1{top:22%;left:10%}.s2{bottom:20%;right:12%}.s3{top:48%;right:8%;font-size:15px}
+.hero .content{padding-top:30px}
+.hero h1{margin-top:42px}
+.hero .sub{max-width:330px;margin:26px auto 0;font-size:11px;letter-spacing:.32em;line-height:2.1;text-transform:uppercase}
+.signature{font-family:Parisienne,cursive;font-size:35px;color:var(--rose);margin-top:28px}
+.details-grid{display:grid;gap:13px;margin:34px auto;max-width:410px}
+.detail{border:1px solid var(--line);border-radius:18px;padding:20px 16px;background:rgba(255,220,225,.045);box-shadow:inset 0 0 24px rgba(255,190,205,.035)}
+.detail .label{font-size:9px;letter-spacing:.35em;color:var(--rose2);text-transform:uppercase}
+.detail .value{font-family:"Cormorant Garamond",serif;font-size:31px;color:var(--cream);margin-top:5px}
+.detail .icon{font-size:19px;color:var(--rose);margin-bottom:5px}
+.wishlist-card{border:1px solid var(--line);border-radius:26px;padding:28px 20px;margin:28px auto;background:rgba(255,220,225,.045)}
+.gift{font-size:68px;line-height:1.3;filter:drop-shadow(0 8px 12px #160008)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;padding:16px 27px;border:1px solid var(--rose2);border-radius:999px;color:var(--cream);text-decoration:none;font-size:12px;letter-spacing:.13em;background:rgba(255,220,225,.06);transition:.25s}
+.button:hover{background:rgba(231,184,189,.16);transform:translateY(-2px)}
+.footer-note{font-family:Parisienne,cursive;font-size:32px;color:var(--rose);margin-top:34px}
+.scroll{position:absolute;bottom:35px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.3em;color:var(--rose2);text-transform:uppercase}
+.scroll:after{content:"↓";display:block;font-size:19px;margin-top:7px;text-align:center}
+@media(min-width:700px){.section{padding:90px 40px}.details-grid{grid-template-columns:repeat(3,1fr)}.detail{padding:22px 10px}.detail .value{font-size:25px}}
+@media(prefers-reduced-motion:no-preference){.content{animation:appear .9s ease both}@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
+</style>
+</head>
+<body>
+<main>
+  <section class="section hero" id="top">
+    <div class="bow"><span></span></div><div class="ribbon"></div>
+    <i class="spark s1">✦</i><i class="spark s2">✧</i><i class="spark s3">✦</i>
+    <div class="content">
+      <div class="eyebrow">особенный день · 2027</div>
+      <div class="ornament">— ♡ —</div>
+      <h1>Приглашение<br><span style="font-size:.72em">на день рождения</span></h1>
+      <div class="rule"></div>
+      <p class="sub">Буду рада разделить этот день с тобой</p>
+      <div class="script" style="margin-top:30px">Ангелина ♡</div>
+    </div>
+    <div class="scroll">листай вниз</div>
+  </section>
+
+  <section class="section" id="hello">
+    <div class="bow"><span></span></div><div class="ribbon"></div>
+    <i class="spark s1">✧</i><i class="spark s2">✦</i>
+    <div class="content">
+      <div class="eyebrow">ты приглашён(а)</div>
+      <h2 class="script">Привет!</h2>
+      <div class="ornament">— ♡ —</div>
+      <p>Я приглашаю тебя разделить со мной один особенный день.</p>
+      <p>Буду очень рада видеть тебя на праздновании моего дня рождения и провести этот вечер вместе ♡</p>
+      <div class="rule"></div>
+      <div class="signature">С любовью,<br>Ангелина</div>
+    </div>
+  </section>
+
+  <section class="section" id="details">
+    <div class="bow"><span></span></div><div class="ribbon"></div>
+    <i class="spark s1">✦</i><i class="spark s2">✧</i>
+    <div class="content">
+      <div class="eyebrow">сохрани дату</div>
+      <h2>Детали<br>нашего вечера</h2>
+      <div class="ornament">♡</div>
+      <div class="details-grid">
+        <div class="detail"><div class="icon">✧</div><div class="label">дата</div><div class="value">17.01.2027</div></div>
+        <div class="detail"><div class="icon">◷</div><div class="label">время</div><div class="value">16:00</div></div>
+        <div class="detail"><div class="icon">⌖</div><div class="label">место</div><div class="value">Лофтпарк</div></div>
+      </div>
+      <p>Буду ждать тебя, чтобы вместе сделать этот день ещё прекраснее ♡</p>
+    </div>
+  </section>
+
+  <section class="section" id="wishlist">
+    <div class="bow"><span></span></div><div class="ribbon"></div>
+    <i class="spark s1">✧</i><i class="spark s2">✦</i>
+    <div class="content">
+      <div class="eyebrow">маленькие желания</div>
+      <h2 class="script">Мой вишлист ♡</h2>
+      <div class="rule"></div>
+      <div class="wishlist-card">
+        <div class="gift">🎁</div>
+        <p>Если захочешь порадовать меня подарком, я собрала свои пожелания здесь.</p>
+        <a class="button" href="https://ohmywishes.com/users/gelchiick" target="_blank" rel="noopener noreferrer">Открыть вишлист <span>↗</span></a>
+      </div>
+      <div class="footer-note">До встречи! ♡</div>
+      <div class="ornament">✧ · ♡ · ✧</div>
+      <a class="button" href="#top">Вернуться наверх ↑</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
